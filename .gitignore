@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+!*.env.example
+
+# Logs and runtime output
+*.log
+logs/
+*.err.log
+*.out.log
+Dockerfile.review
+worker-stats-api/ws*-result-comment.md
+worker-stats-api/.learnings/
+
+# Test and coverage output
+coverage/
+.nyc_output/
+
+# Build output
+dist/
+build/
+.next/
+.vite/
+
+# Local backend runtime data
+worker-stats-api/data/*.json
+worker-stats-api/backups/
+worker-stats-api/exports/
+worker-stats-api/logs/
+worker-stats-api/ops/tmp-retest/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
