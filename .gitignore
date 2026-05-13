@@ -19,6 +19,7 @@ worker-stats-api/.learnings/
 # Test and coverage output
 coverage/
 .nyc_output/
+.playwright-cli/
 
 # Build output
 dist/
